@@ -1,0 +1,22 @@
+[
+  {
+    "name": "1-start.jpg",
+    "query": "?shot=title&seed=1",
+    "description": "Title and controls: BRAM the furnace brawler and VESPER the grey piker flank the logo on the forge arena."
+  },
+  {
+    "name": "2-play.jpg",
+    "query": "?shot=fight&seed=1",
+    "description": "Round one opens with the ROUND 1 / FIGHT! banner as BRAM's heavy blow connects; health bars, meter, clock and hit sparks are live."
+  },
+  {
+    "name": "3-end.jpg",
+    "query": "?shot=end&seed=1",
+    "description": "Winner screen after a best-of-three duel, with the champion's victory pose and rematch prompt."
+  },
+  {
+    "name": "4-ko.jpg",
+    "query": "?shot=ko&seed=1",
+    "description": "The knockout moment: the final blow, a falling fighter, the K.O. banner and an outlined FINAL BLOW callout placed clear of the fighters."
+  }
+]
